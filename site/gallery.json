@@ -102,6 +102,11 @@
       "src": "assets/event-video-4.mp4",
       "poster": "assets/video-4.jpg",
       "title": "Event highlights 04"
+    },
+    {
+      "src": "assets/event-video-5.mp4",
+      "poster": "assets/video-5.jpg",
+      "title": "Birthday Celebration"
     }
   ]
 }

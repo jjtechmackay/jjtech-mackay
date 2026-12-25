@@ -51,6 +51,12 @@ Select a preview to open the original video file on GitHub.
 | [![Event video three](site/assets/video-3.jpg)](site/assets/event-video-3.mp4) | [![Event video four](site/assets/video-4.jpg)](site/assets/event-video-4.mp4) |
 | [Watch video 3](site/assets/event-video-3.mp4) | [Watch video 4](site/assets/event-video-4.mp4) |
 
+### Birthday Celebration
+
+[![Birthday Celebration video preview](site/assets/video-5.jpg)](site/assets/event-video-5.mp4)
+
+[Watch Birthday Celebration](site/assets/event-video-5.mp4) · 56 seconds
+
 [Watch the videos on our website](https://jjtechmackay.com/#videos)
 
 ## Plan your event with JJTECH
@@ -67,7 +73,7 @@ Tell us your event date, venue, event type and screen requirements.
 
 ## About this repository
 
-This is JJTECH's public business showcase and website reference copy. It contains **17 photos and 4 videos**, together with website source and media-management guidance.
+This is JJTECH's public business showcase and website reference copy. It contains **17 photos and 5 videos**, together with website source and media-management guidance.
 
 **This repository is not connected to live website publishing. Editing or uploading files here does not change jjtechmackay.com. No automatic deployment is configured.**
 
