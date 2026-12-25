@@ -1,7 +1,9 @@
 <div align="center">
 
 # JJTECH Mackay
-### LED Screen Hire & Event Visuals
+### LED screen hire, installation and live operation
+
+Serving Mackay, Townsville and Rockhampton.
 
 **Rental · Delivery & Installation · Live Operation**
 
